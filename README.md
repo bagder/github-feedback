@@ -32,7 +32,6 @@ runnning a project like [curl](https://github.com/curl/curl) easier.
 
 ## git integration
 
-- [Commit emails with diffs](commit-mail-diff.md)
 - [Support a merges keyword](merges.md)
 
 # Feedback?
